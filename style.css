@@ -1,0 +1,17 @@
+.figtree-thin {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.figtree-thick {
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.dark-shadow{
+  box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+}
